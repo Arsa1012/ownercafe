@@ -1,0 +1,57 @@
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #2d3436;
+  color: white;
+  text-align: center;
+}
+
+.login-box, .dashboard, #menuContent {
+  margin-top: 5%;
+  background: #636e72;
+  padding: 20px;
+  border-radius: 10px;
+  width: 320px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  padding: 10px 20px;
+  background: #00cec9;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.error {
+  color: red;
+}
+
+.menu-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.menu-card {
+  background: #00b894;
+  padding: 15px;
+  border-radius: 8px;
+  width: 120px;
+  cursor: pointer;
+  font-weight: bold;
+}
